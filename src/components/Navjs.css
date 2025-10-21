@@ -1,0 +1,13 @@
+.custom-navbar {
+  background-color: skyblue !important;
+}
+
+.custom-navbar .navbar-brand,
+.custom-navbar .nav-link {
+  color: #000 !important; /* Black text for better contrast */
+  font-weight: bold;
+}
+
+.custom-navbar .nav-link:hover {
+  color: #fff !important;
+}
